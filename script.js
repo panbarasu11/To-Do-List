@@ -1,6 +1,6 @@
 
 
-const addTask = document.querySelector(".addTask")
+const addTask = document.querySelector(".addTask");
 const displayTask = document.querySelector("#display");
 const input = document.querySelector("#inputTask");
 
